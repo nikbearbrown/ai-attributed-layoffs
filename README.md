@@ -16,7 +16,7 @@ Layoff trackers count a cut as "AI-related" when the employer says so. No tracke
 
 ## Where the draft is
 
-The draft is [paper/draft.md](paper/draft.md): a rough protocol with a working abstract, outline and draft prose for every section, the estimand, placebos and threats. It was drafted on 2026-12-05 with the [Paper Orchestrator](https://github.com/nikbearbrown/paper-orchestrator) workflow from the founding [design note](paper/design-note.md). Each source was checked once by AI agents. Results are in the [evidence ledger](paper/evidence.md), and a self-review with ranked issues is in [paper/review.md](paper/review.md).
+The draft is [paper/draft.md](paper/draft.md): a rough protocol with a working abstract, outline and draft prose for every section, the estimand, placebos and threats. It was drafted on 2026-12-05 with the Paper Orchestrator workflow from the founding [design note](paper/design-note.md). Each source was checked once by AI agents. Results are in the [evidence ledger](paper/evidence.md), and a self-review with ranked issues is in [paper/review.md](paper/review.md).
 
 ## What needs to be done
 

@@ -1,0 +1,8 @@
+# downloaded inputs and licensed data never go in the repository
+/source/
+/data/
+/logs/
+/derived/
+/env/
+__pycache__/
+.DS_Store

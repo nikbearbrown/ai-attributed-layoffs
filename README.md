@@ -21,7 +21,7 @@ The draft is [paper/draft.md](paper/draft.md): a rough protocol with a working a
 ## What needs to be done
 
 - **Confirm access to Revelio Individual on WRDS.** Everything that links an announcement to who left depends on it. See the [data plan](docs/DATA.md#decisions-that-change-what-we-collect).
-- **Count the events.** How many AI-attributed layoffs at Compustat firms from 2023 to 2026 have enough observed departures? This decides whether the main test has power.
+- **Finish the event count.** A [first count](docs/EVENT-COUNT.md) found 134 AI-linked layoffs at 98 US public companies, 92 of them attributed to AI by the employer. That is enough to detect a moderate effect, not a small one. Still to do: the Compustat match, departures per event, and the non-AI comparison pool.
 - **Code the announcements.** Pilot the attribution scale on 30 events with two human coders, then revise the codebook.
 - **Settle the author decisions** marked `[AUTHOR DECISION]` in the draft. The [self-review](paper/review.md) lists them.
 - **Finish the source checks** listed as partial or unverified in the [evidence ledger](paper/evidence.md), and do a real search for prior work that already makes this link.
@@ -44,6 +44,9 @@ Start with [Getting started](CONTRIBUTING.md#getting-started) in the [contributo
 | [paper/evidence.md](paper/evidence.md) | Each source, what was read, and whether it supports the claim |
 | [paper/review.md](paper/review.md) | Self-review: ranked issues, repairs made and open decisions |
 | [docs/DATA.md](docs/DATA.md) | The data the design needs, where it comes from, and what is confirmed |
+| [docs/EVENT-COUNT.md](docs/EVENT-COUNT.md) | How many AI-attributed layoffs the main test can use, and its power |
+| [docs/event-count/](docs/event-count) | The dated list of 134 events |
+| [code/event-count](code/event-count) | The code that builds the count |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | Ways to help code, check, build and write the paper |
 
 ## Related papers
@@ -55,7 +58,7 @@ Start with [Getting started](CONTRIBUTING.md#getting-started) in the [contributo
 
 ## Status and open decisions
 
-- **Stage: rough protocol draft.** No data pulled, no events coded, no test run.
+- **Stage: rough protocol draft.** Events counted from public trackers (2026-12-05); no events coded by us, no workforce data pulled, no test run.
 - **Sources have had one AI-agent pass.** No person has reviewed it.
 - **Blocking:** Revelio Individual access is unverified.
 - **Authorship and venue are not decided.**

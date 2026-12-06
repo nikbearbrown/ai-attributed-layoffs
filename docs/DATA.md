@@ -1,12 +1,12 @@
 # Data plan
 
-What the [draft](../paper/draft.md) needs, where each piece comes from, and what is confirmed. Dataset descriptions follow the [Humanitarians AI dataset catalog](https://github.com/nikbearbrown/hai-research/blob/main/datasets/README.md). Nothing has been downloaded for this paper yet.
+What the [draft](../paper/draft.md) needs, where each piece comes from, and what is confirmed. Dataset descriptions follow the [Humanitarians AI dataset catalog](https://github.com/nikbearbrown/hai-research/blob/main/datasets/README.md). Only the public event lists used in the [event count](EVENT-COUNT.md) have been downloaded so far.
 
 ## What the paper needs
 
 | Piece | Unit | Source | Status |
 |---|---|---|---|
-| Layoff events | firm × announcement date | Layoffs.fyi and its AI tracker; Revelio WARN Layoffs (`revelio_layoffs`); state WARN databases; SEC 8-K Item 2.05 (EDGAR submissions index); news | To build. Event rules are an open decision (draft §4.1). |
+| Layoff events | firm × announcement date | AI Layoffs register ([ailayoffs.org](https://ailayoffs.org), Zenodo v1.36); Layoffs.fyi and its AI tracker; Revelio WARN Layoffs (`revelio_layoffs`); state WARN databases; SEC 8-K Item 2.05 (EDGAR submissions index); news | **First count done:** 134 events at 98 US 10-K filers ([EVENT-COUNT.md](EVENT-COUNT.md)). Event rules are still an open decision (draft §4.1). |
 | Attribution codes | event × venue | Press statements, earnings calls, 10-K/10-Q text, 8-K, New York WARN | To build. Codebook in draft §4.2. Earnings-call transcripts (Capital IQ on WRDS) access unverified. |
 | Departures | worker spell | Revelio Individual (`revelio_individual`) on WRDS | **Blocking. Access unverified.** The WRDS catalog note lists Revelio as "sample visible, full access unverified". |
 | Occupation exposure | O\*NET-SOC occupation | Anthropic Economic Index (automation share), Microsoft "Working with AI", Felten–Raj–Seamans; O\*NET 31.0 | Public. AEI and O\*NET 31.0 already used in *A New Shape for Work*; pin the same files. |

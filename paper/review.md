@@ -7,7 +7,7 @@
 | ID | Severity | Location | Problem | Smallest repair | Acceptance check | Status |
 |---|---|---|---|---|---|---|
 | C1 | Critical | Design note §7 step 4 | Comparing raw exposure shares of departures between AI and non-AI events confounds attribution with each firm's standing occupational mix. Tech firms both cite AI more and employ more exposed workers. | Measure each event against the firm's own baseline separations (Δ*S*), then compare (draft §5.1). | Balance table on baseline *S* reported; τ estimated on Δ*S*. | Repaired in draft |
-| C2 | Critical | Draft §6 | Feasibility unknown. The number of AI-attributed events at Compustat firms with enough observed departures may be too small for RQ1. | Count events and run a minimum-detectable-effect calculation before pulling outcomes. | MDE reported against plausible τ. | Needs new research |
+| C2 | Critical → Major | Draft §6 | Feasibility was unknown. A count on 2026-12-05 found 92 employer-attributed events at 79 US 10-K filers; the minimum detectable τ is about 0.34 SD with 1:3 matching. Departures per event are still unknown. | Count observed departures per event once Revelio access is confirmed; state in the abstract that only a moderate signal is detectable. | Departures-per-event table; abstract states the detectable size. | Partly resolved ([EVENT-COUNT.md](../docs/EVENT-COUNT.md)) |
 | C3 | Critical | Design note §7 step 5 | The 2019–21 placebo had no AI attribution to test, so it couldn't show what it claimed. The main comparison with non-AI events already handles "layoffs in general skew to exposed jobs". | Replace with the future-citer placebo, shifted dates and a negative-control outcome (draft §5.4). | Placebo specified before data pull. | Repaired in draft |
 | C4 | Critical | Draft §4.3 | The whole worker-level design depends on Revelio Individual, whose access is unverified. | Ask WRDS; specify the fallback (WARN titles, firm-level tests) and say what the paper becomes under it. | Access confirmed in writing, or fallback adopted and abstract rewritten. | Needs action (Bear) |
 | M1 | Major | Design note §7 step 6 | "Share of each mechanism" needs a mixture model that the overlapping signatures can't identify. | Report pre-registered indicator profiles instead (draft §5.5). | Rules fixed before data; profiles reported. | Repaired; author decision |
@@ -34,4 +34,4 @@
 
 ## Readiness
 
-Rough protocol draft for collaboration. Not ready for pre-registration until C2, C4 and the event rules are settled.
+Rough protocol draft for collaboration. Not ready for pre-registration until C4 (Revelio access), the departures-per-event count and the event rules are settled.

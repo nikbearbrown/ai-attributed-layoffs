@@ -67,7 +67,8 @@ The hypotheses and the decision rules in §5 are written before any data are pul
 - **Sources for discovery:** Challenger monthly reports (counts only, no firm list; used for context). Layoffs.fyi and its AI tracker (firm, date, source link; tech-skewed). Revelio WARN Layoffs on WRDS (`revelio_layoffs`). State WARN databases. SEC 8-K Item 2.05 filings from the EDGAR submissions index. News search.
 - **Sample:** US firms in Compustat, announcement dates 2023-01-01 to 2026-09-30 (the Compustat quarterly cutoff is 2026 Q3). A placebo set of 2019–2021 layoff events at the same firms.
 - **Event rules:** `[AUTHOR DECISION: minimum size (e.g., ≥100 workers or ≥1% of headcount); how to merge a multi-wave program into one event; how to treat firms with several events]`.
-- `[DATA NEEDED: count of eligible AI-attributed events; this decides whether RQ1 is feasible (review C2)]`
+- **First count (2026-12-05, [docs/EVENT-COUNT.md](../docs/EVENT-COUNT.md)):** two public trackers (the AI Layoffs register and Layoffs.fyi) give 134 AI-linked events at 98 US 10-K filers, January 2023 to September 2026. In 92 of these events, at 79 firms, the employer itself named AI; in 32 only the press did. Six in ten fall in 2026, and about half are at software and business-services firms. The register's attribution codes are a starting point for §4.2, not a substitute.
+- `[DATA NEEDED: Compustat gvkey match; size of the non-AI comparison pool]`
 
 ### 4.2 Attribution coding (unit: event × venue)
 
@@ -147,7 +148,7 @@ For each event, compare attribution strength across the venues that exist for it
 
 ## 6. Feasibility and power
 
-`[DATA NEEDED: number of AI-attributed events at Compustat firms with ≥ N departures observed in Revelio]`. The design note's examples cover large firms. The Revelio cohort includes Meta, Amazon, Atlassian, Coinbase, Block, Cloudflare, Dropbox, Duolingo, GM, UPS and McKinsey, not all of which are public. Before any outcome is pulled, run a minimum-detectable-effect calculation for τ from the event count and the observed baseline variance of *S*.
+The event count ([docs/EVENT-COUNT.md](../docs/EVENT-COUNT.md)) gives about 92 employer-attributed events. With 1:3 matching, the main test can detect τ of about 0.34 standard deviations of Δ*S* (0.36 with the firm as the unit; 80% power, 5% two-sided). A small effect (0.2 SD) would need about 260 events. So the paper can test for a moderate signal in the attributions but cannot rule out a small one. The abstract must say so. `[DATA NEEDED: observed departures per event in Revelio, which set the real standard deviation of ΔS]`
 
 ## 7. Threats to validity
 
